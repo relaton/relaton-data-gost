@@ -4,8 +4,7 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: rus
-  content: "Фланцы стальные резьбовые на \r Ру 20-100 МПа (200-1000 кгс/см кв.). Технические
-    условия"
+  content: "Фланцы стальные резьбовые на \r Ру 20-100 МПа (200-1000 кгс/см кв.). Технические условия"
   type: main
 docidentifier:
 - content: GOST 9399-81
