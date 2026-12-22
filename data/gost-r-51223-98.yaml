@@ -4,8 +4,7 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: rus
-  content: "Средства защитные банковские.\r Шлюзы для передачи ценностей. Общие технические
-    условия"
+  content: "Средства защитные банковские.\r Шлюзы для передачи ценностей. Общие технические условия"
   type: main
 docidentifier:
 - content: GOST R 51223-98
