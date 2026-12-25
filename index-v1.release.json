@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "index": "index-v1",
+  "sha256": "048752ce14e805bb7e27908eac5defcfd0cf1348b356483a9de1dbac20b338e6",
+  "bytes": 242358,
+  "count": 42112,
+  "generated": "2026-12-25T19:36:32Z",
+  "source_revision": "7fbe774bfe08a1c1aa82911e6789c2620dccf70b",
+  "run_id": "51837082202",
+  "repository": "relaton/relaton-data-gost"
+}
