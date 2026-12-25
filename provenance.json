@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-gost",
   "workflow": "Crawler",
-  "run_id": "40753201117",
+  "run_id": "51743979263",
   "run_attempt": "1",
-  "source_revision": "f2d0b5b6209da01c03d41651e14f46a9b9ed91f3",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-10-28T19:21:36Z"
+  "source_revision": "1d3e40f6bba7dc69d8e8c3b3bd3541f7c65497c1",
+  "crawler": "bundle exec relaton-fetch gost",
+  "crawled_at": "2026-12-25T07:03:54Z"
 }
