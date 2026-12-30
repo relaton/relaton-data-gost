@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-gost",
   "workflow": "Crawler",
-  "run_id": "52613154859",
+  "run_id": "52834376365",
   "run_attempt": "1",
-  "source_revision": "235c3bb87cae3d3500281bab54be6a593608b2ff",
+  "source_revision": "c4513a0d67265d4b5a35d54ac4cc344c1d7b8cf5",
   "crawler": "bundle exec relaton-fetch gost",
-  "crawled_at": "2026-12-29T21:05:36Z"
+  "crawled_at": "2026-12-30T20:35:29Z"
 }
